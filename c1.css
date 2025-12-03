@@ -1,0 +1,54 @@
+html, body{
+    height: 100%;
+    margin: 0;
+}
+body {
+  display: flex;
+  background-color: rgb(248, 174, 212);
+  justify-content: center;
+  align-items: center;
+
+}
+.carte {
+  width: 350 px;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  flex-direction: column;
+  background-color: rgb(241, 245, 248);
+  
+}
+.carte h1 {
+  margin: 0 0 10px;
+  color: rgb(10, 16, 16);
+}
+
+.carte h2 {
+  margin: 0 0 10px;
+  color: rgb(20, 24, 24);
+}
+
+.carte p {
+  margin: 0 0 10px;
+  color: rgb(20, 24, 24);
+  text-align: justify;
+}
+
+.carte button {
+  background-color: #c21e7b;
+  width:70px;
+  height: 40px;
+  border-radius: 10px;
+  margin: 0;
+  color: rgb(11, 11, 8);
+  padding: 10px 18px;
+  font-size: 16px;}
+  
+
+.carte img{
+    width: 120px;
+    height: 120px;
+    border-radius: 50px;
+    margin: 0;
+
+}
